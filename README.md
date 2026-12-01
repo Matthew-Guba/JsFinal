@@ -1,3 +1,4 @@
+https://github.com/user-attachments/assets/7741c273-f5b9-42c8-ad6e-43fa840b739e
 # JsFinal — Каталог фильмов и сериалов
 
 Веб-приложение для поиска и просмотра информации о фильмах и сериалах, вдохновленное Кинопоиском. Работает на базе [Kinopoisk API Unofficial](https://kinopoiskapiunofficial.tech).
